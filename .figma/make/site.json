@@ -1,0 +1,10 @@
+{
+  "description": "A minimalist productivity app that helps users organize tasks, projects, goals, and habits with clear insights and seamless life management.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
